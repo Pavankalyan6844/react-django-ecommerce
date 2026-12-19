@@ -24,21 +24,22 @@ A full-stack e-commerce web application built with **React (Vite)**, **Tailwind 
 - **Frontend:** React (Vite), Tailwind CSS, Axios, Lucide React
 - **Backend:** Python 3.13, Django, Django REST Framework
 - **Database:** SQLite
+
 ## Project Setup 
-- Backend Setup (Django)
- python -m venv venv
-# On Windows (PowerShell):
+## Backend Setup (Django)
+- python -m venv venv
+## On Windows (PowerShell):
 .\venv\Scripts\activate
 
 cd backend
-pip install django djangorestframework django-cors-headers
-python manage.py migrate
-python manage.py createsuperuser   # Optional: to add products via Django Admin
-python manage.py runserver
+-pip install django djangorestframework django-cors-headers
+-python manage.py migrate
+-python manage.py createsuperuser   
+-python manage.py runserver
 - Frontend Setup (React + Vite)
-  cd frontend
-npm install
-npm run dev
+  -cd frontend
+-npm install
+-npm run dev
 
 ## Project Structure
 
